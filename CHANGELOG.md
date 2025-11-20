@@ -1,4 +1,10 @@
-## [Unreleased]
+### Added
+
+- Tailwind CSS configuration for styling
+
+### Changed
+
+- Updated Vite configuration to include Tailwind CSS plugin
 
 ### Refactored
 
